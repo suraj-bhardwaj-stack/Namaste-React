@@ -1,0 +1,19 @@
+{
+  "name": "inception",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start" : "parcel index.html",
+    "bulid" : "parcel build index.html",
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
